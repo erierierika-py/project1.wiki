@@ -33,3 +33,27 @@ existem linhas ordenadas ou nao ordenadas
 _italicooo_  *jsrfsbs* 
 
 __texto a negrito__ **heeheheh** 
+
+
+## Emojis
+
+exemplo  :smile: 
+
+## Lista de tarefas
+
+- [ ] fazer o teste
+- [x] marcar as faltas
+
+
+## Alertas (Github)
+
+> [!NOTE]
+> isto é uma nota
+> devemos escrever '[!NOTE]' no ínico
+
+> [!IMPORTANTE]
+> nota importante
+
+> [!WARNING]
+> este é um aviso
+> 
